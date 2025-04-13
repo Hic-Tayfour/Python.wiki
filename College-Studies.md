@@ -50,7 +50,7 @@ Aproveite o material disponível para aprofundar seus estudos!
 **Resumo**: 
 
 Nesta seção, você encontrará minhas anotações de aula, resoluções de exercícios e provas referentes à disciplina Dinâmica de Sistemas. O foco da matéria é a construção de algoritmos em Python voltados à resolução de problemas de estimação de variáveis em sistemas dinâmicos.
-Para isso, utilizamos equações diferenciais ordinárias (EDOs) implementadas por meio da função `odeint, disponível na biblioteca `scipy.integrate`.
+Para isso, utilizamos equações diferenciais ordinárias (EDOs) implementadas por meio da função `odeint`, disponível na biblioteca `scipy.integrate`.
 Aproveite o material para aprofundar seus estudos e fortalecer seu domínio sobre modelagem matemática aplicada!
 
 ---
