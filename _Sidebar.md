@@ -1,5 +1,5 @@
 ## 🏠 Página Inicial
-- [📘 Bem-vindo à Wiki do Projeto R](Home)
+- [📘 Bem-vindo à Wiki do Projeto Python](Home)
 
 ---
 
@@ -7,24 +7,22 @@
 - [📁 College Studies](College-Studies)
 - [📁 College Works](College-Works)
 - [📄 Documentação e Políticas](Home#-documentação-e-políticas)
-- [🛠️ Tecnologias e Linguagem](https://github.com/Hic-Tayfour/R/wiki#-tecnologias-e-linguagem)
+- [🛠️ Tecnologias e Linguagem](Home#-tecnologias-e-linguagem)
 - [✍️ Como Contribuir](Home#-como-contribuir)
 
 ---
 
-## 🎓 College Works  
-- [📊 Estatística I](College-Works#-estat%C3%ADstica-i)  
-- [📈 Estatística II](College-Works#-estat%C3%ADstica-ii)  
-- [📉 Econometria](College-Works#-econometria)  
-- [⏱️ Econometria Avançada (Séries Temporais)](College-Works#-econometria-avan%C3%A7ada-s%C3%A9ries-temporais)  
-- [🤖 Modelagem Preditiva](College-Works#-modelagem-preditiva)  
-- [🧬 Microeconomia IV](College-Works#-microeconomia-iv)  
-- [📈 Problemas em Economia](College-Works#-problemas-em-economia)  
-- [🤖📈⏱️🧬 TCC](College-Works#%EF%B8%8F-tcc)
+## 🎓 College Works
+- [🖥️ Sistemas de Informação](College-Works#-sistemas-de-informa%C3%A7%C3%A3o)
+- [💹 Finanças I](College-Works#-finan%C3%A7as-i)
+- [📊 Modelos para Tomada de Decisão](College-Works#-modelos-para-tomada-de-decis%C3%A3o)
+- [💹 Finanças II](College-Works#-finan%C3%A7as-ii)
+- [💹 Finanças III](College-Works#-finan%C3%A7as-iii)
 
 ---
 
 ## 📚 College Studies
-- [📘 Zerando o Livro R para Data Science](College-Studies#-zerando-o-livro-r-para-data-science)
-- [📦 Bibliotecas que usei na Faculdade](College-Studies#-bibliotecas-que-usei-na-faculdade)
-- [🧾 Zerando Livro em R.R](College-Studies#-zerando-livro-em-rr)
+- [🐍 Revisão de Python](College-Studies#-revis%C3%A3o-de-python)
+- [📊 Modelos Para Tomada de Decisão](College-Studies#modelos-para-tomada-de-decis%C3%A3o)
+  - [📦 Simulação de Estoques](College-Studies#simula%C3%A7%C3%A3o-de-estoques)
+  - [🔁 Dinâmica de Sistemas](College-Studies#din%C3%A2mica-de-sistemas)
