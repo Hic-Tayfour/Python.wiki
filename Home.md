@@ -2,7 +2,7 @@
 
 Este repositório foi criado para centralizar materiais acadêmicos, estudos e projetos desenvolvidos em **linguagem Python**, com foco em aplicações práticas, análise de dados e desenvolvimento científico. Aqui você encontrará orientações para contribuir, organização do conteúdo, padrões de conduta e, futuramente, exemplos práticos.
 
---
+---
 
 ## 📂 Estrutura do Repositório
 
