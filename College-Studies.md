@@ -9,11 +9,6 @@ A pasta **College Studies** reúne estudos complementares em Python desenvolvido
 📁 [Revisão de *Python*](https://github.com/Hic-Tayfour/Python/blob/main/College%20Studies/Revis%C3%A3o%20de%20Python.py)  
 **Resumo**:  
 
-📁 [Revisão de Python com Chat Interativo](https://github.com/Hic-Tayfour/R/blob/main/College%20Studies/Modelos%20Para%20Tomada%20De%20Decisao/Revis%C3%A3o%20de%20Python.py)  
-**Resumo**:  
-
-Script didático de revisão da linguagem **Python**, estruturado em forma de *chat interativo com células* (modo script interativo do VS Code / Jupyter). O conteúdo cobre fundamentos essenciais para iniciantes e serve como ponte para estudantes que migram de Python para R.
-
 Inclui explicações e exemplos práticos sobre:
 
 - Declaração de variáveis e tipos de dados
